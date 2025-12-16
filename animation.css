@@ -1,0 +1,32 @@
+/* .card-icon{
+    animation: autorotate both ;
+    animation-timeline: view();
+}
+@keyframes autorotate {
+    from {
+        transform: rotate(360deg);
+    }
+    to {
+        transform: rotate(0deg);
+    }
+} */
+#im{
+    background-repeat: no-repeat;
+    width: 360px;
+    height: 360px;
+
+}
+.hero-title {
+  display: inline-block;
+  margin: 0 0.5rem;
+
+  animation: backInUp; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 2s; /* don't forget to set a duration! */
+}
+.card-icon{
+     display: inline-block;
+  margin: 0 0.5rem;
+
+  animation: bounceIn; 
+  animation-duration: 2s;
+}
